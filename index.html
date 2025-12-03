@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+	<meta name="generator" content="Hugo 0.104.3" />
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,minimum-scale=1"><title>Fei Song</title>
+<meta property="og:title" content="Fei Song">
+<meta property="og:type" content="website">
+
+
+<meta property="og:image" content="img/main.png">
+
+<meta property="og:url" content="https://songfei-psy.github.io/">
+
+<meta property="og:description" content="The homepage of Fei Song">
+<meta name="Description" property="description" content="The homepage of Fei Song">
+ 
+
+
+<link rel="stylesheet" href="css/style.min.css">
+<link rel="icon" href=img/smile.png>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#ffffff">
+<link rel="webmention" href="https://webmention.io/hugocisneros.com/webmention">
+<link rel="pingback" href="https://webmention.io/hugocisneros.com/xmlrpc">
+
+<script>function updateMode(){localStorage.theme==="dark"||!("theme"in localStorage)&&window.matchMedia("(prefers-color-scheme: dark)").matches?document.documentElement.classList.add("dark"):document.documentElement.classList.remove("dark")}function toggleMode(){localStorage.theme==="dark"?localStorage.theme="light":localStorage.theme="dark",updateMode()}window.onload=updateMode();function toggleMenu(){let e=document.getElementById("navbar-default");e.classList.contains("hidden")?e.classList.remove("hidden"):e.classList.add("hidden")}</script>
+
+  </head>
+  <body>
+    <header class="md:px-0 px-2">
+        <nav>
+            <div class="container flex flex-wrap justify-between items-center mx-auto">
+                <div class="nav-main my-2.5">
+                    <a href="https://songfei-psy.github.io/" class="nav-title py-2.5 text-2xl text-zinc-600 dark:text-zinc-300 hover:border-b-0">Fei Song</a>
+                </div>
+                <button type="button"
+                        onclick="toggleMenu()"
+                        class="inline-flex items-center p-2 ml-3
+                              text-sm text-gray-500
+                              rounded-lg md:hidden hover:bg-gray-100
+                              focus:outline-none focus:ring-2
+                              focus:ring-gray-200 dark:text-gray-400
+                              dark:hover:bg-gray-700 dark:focus:ring-gray-600"
+                        aria-controls="navbar-default"
+                        aria-expanded="false">
+                    <span class="sr-only">Open main menu</span>
+                    <svg class="w-6 h-6" aria-hidden="true" fill="currentColor"
+                         viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                      <path fill-rule="evenodd" d="M3 5a1 1 0 011-1h12a1 1 0 110 2H4a1 1
+                                       0 01-1-1zM3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1
+                                       0 01-1-1zM3 15a1 1 0 011-1h12a1 1 0 110 2H4a1 1
+                                       0 01-1-1z" clip-rule="evenodd"></path>
+                    </svg>
+                </button>
+                <div class="hidden w-full md:block md:w-auto" id="navbar-default">
+                    <ul class="grid md:grid-flow-col items-center justify-between text-lg my-2.5">
+                        <li class="p-2.5 md:first:pl-0 md:border-none border-b list-none">
+                            <a class="text-zinc-600 dark:text-zinc-300 hover:border-b-0" href="#about">About</a>
+                        </li>
+                        <li class="p-2.5 md:first:pl-0 md:border-none border-b list-none">
+                            <a class="text-zinc-600 dark:text-zinc-300 hover:border-b-0" href="#research">Research</a>
+                        </li>
+                        <li class="p-2.5 md:first:pl-0 md:border-none border-b list-none">
+                            <a class="text-zinc-600 dark:text-zinc-300 hover:border-b-0" href="#experience">Experience</a>
+                        </li>
+                        <li class="p-2.5 md:first:pl-0 md:border-none border-b list-none">
+                            <a class="text-zinc-600 dark:text-zinc-300 hover:border-b-0" href="about/CV_FeiSong.pdf">CV</a>
+                        </li>
+        
+                        <li class="h-7 pl-2.5 pr-0 list-none">
+                          <button type="button" onclick="toggleMode()" class="h-full"  aria-label="Toggle between dark and light mode">
+                            <img class="h-7 w-7 max-h-full mb-1.5 p-1.5 hidden dark:inline"
+                                 id="ligh-mode-button-img"
+                                 alt="A sun icon for switching to light mode"
+                                 src="img/light_mode.svg">
+                            <img class="h-7 w-7 max-h-full mb-1.5 p-1.5 inline dark:hidden"
+                                 id="dark-mode-button-img"
+                                 alt="A moon icon for switching to dark mode"
+                                 src="img/dark_mode.svg">
+                          </button>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content h-card container mt-2 m-auto leading-loose md:px-0 px-2 z-0 Page(/_index.md)" role="main">
+    
+    <div class="head container grid sm:grid-cols-2 grid-cols-1
+            justify-around flex-wrap items-center"
+     itemscope itemtype="http://schema.org/Person">
+    <div class="picture p-8 max-w-[80%] mx-auto basis-20 grow shrink"
+         itemscope itemtype="http://schema.org/ImageObject">
+        <picture>
+            
+            <source srcset="img/main.png"
+                    >
+            <img class="main-image u-photo mx-auto"
+                 itemprop="contentUrl" alt="Main picture"
+                 src="img/main.png">
+        </picture>
+    </div>
+    <div class="mx-4 ml-8 basis-60 grow shrink-2 leading-snug text-base">
+        <a  class="u-url font-bold" rel="me" itemprop="url" href="https://songfei-psy.github.io/">
+            <h1 class="text-black dark:text-zinc-300 p-name border-0"
+                itemprop="name">Fei Song
+            </h1>
+        </a>
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+<!-- About Section -->
+<section id="about">
+        <h2 itemprop="jobTitle" class="text-xl my-0 border-none">Postdoctoral Researcher</h2>
+            
+            <div itemprop="address" itemscope itemtype="http://schema.org/PostalAddress">
+            <span itemprop="addressLocality">School of Psychology</span>
+            <br>
+            <span itemprop="addressLocality">Shanghai Jiao Tong University, Shanghai, China</span>
+            <br>
+            Advisor: <a href="https://ruyuanzhang.github.io/people.html">Prof. Ruyuan Zhang
+            <br>
+            <br>
+            <span itemprop="streetAddress">
+                Email: songfei20160903@gmail.com
+            </span>
+            <br>
+            <br>
+            <a href="https://scholar.google.com/citations?user=x8J2FNMAAAAJ&hl=en">Google Scholar</a> &ensp; <a href="https://github.com/songfei-psy">GitHub</a> 
+        
+            <br>
+            </div>
+            
+    </div>
+</div>
+</section>
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+<section id="research">
+
+<!-- Bio Section -->
+<h2 id="bio">Bio</h2>
+
+<p>
+    I received my Ph.D. from the Shenyang Institute of Automation, Chinese Academy of Sciences. During my doctoral studies, I was advised by 
+    <a href="https://sss.bnu.edu.cn/en/Faculty/Programs/0e3da105086a46f49163d4b038af6902.htm" target="_blank">Prof. Bailu Si</a>, 
+    who moved to Beijing Normal University during my Ph.D. period.
+</p>
+
+<p>
+    My research broadly focuses on <b>spatial cognition</b>, <b>planning</b>, and <b>computational modeling</b>, 
+    exploring how insights from <b>biological intelligence</b> can inspire principles for 
+    <b>artificial intelligence</b>. I am particularly interested in the mechanisms underlying spatial navigation, 
+    goal-directed behavior, and planning, and have previously developed computational models and 
+    algorithmic frameworks for <b>physical-space navigation</b> and <b>path planning</b>.
+</p>
+
+<p>
+    I am currently a <b>Postdoctoral Researcher</b> in the School of Psychology at 
+    <b>Shanghai Jiao Tong University</b>, where I work with 
+    <a href="https://ruyuanzhang.github.io/people.html" target="_blank">Prof. Ruyuan Zhang</a>. 
+    My current research focuses on <b>human cognition and planning</b>, 
+    aiming to bridge computational algorithms with cognitive theories to better understand the 
+    representational and inferential processes that underlie intelligent behavior.
+</p>
+
+<p> </p>
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+
+
+
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+<!-- News Section -->
+<h2 id="news">News</h2>
+<ul>
+    <li>
+    <strong>[10/2025]&nbsp;</strong>
+    Our collaborative work 
+    <a href="https://arxiv.org/abs/2510.02853" target="_blank">
+        📐 <i>The Principle of Isomorphism: A Theory of Population Activity in Grid Cells and Beyond</i> 🧩
+    </a> 
+    is now available on arXiv.
+    </li>
+
+    <li>
+        <strong>[08/2025]&nbsp;</strong>
+        I officially started my postdoctoral research position at the 
+        <b>School of Psychology, Shanghai Jiao Tong University</b>,  
+        joining Prof. Ruyuan Zhang’s research group.
+    </li>
+
+    <li>
+        <strong>[06/2025]&nbsp;</strong>
+        I successfully obtained my Ph.D. degree! 🎓  
+        I am deeply grateful for the rigorous academic training at the 
+        <b>Shenyang Institute of Automation</b>,  
+        and for the inspiring research atmosphere at the 
+        <b>School of Systems Science, Beijing Normal University</b>,  
+        both of which shaped my doctoral journey.  
+
+        A heartfelt thanks to my mentor, Prof. Bailu Si 🙏,  
+        for his guidance, encouragement, and long-term support. 
+
+        I also cherish all the wonderful friends, collaborators, and labmates I met at BNU 🤝🌟 — our discussions, shared ideas, and the time we spent together made these years truly memorable.  
+    </li>
+
+    
+    <li>
+        <strong>[05/2025]&nbsp;</strong>
+        Our work 
+        <a href="https://doi.org/10.1109/TCDS.2025.3592082" target="_blank">
+            🤖 <i>An Improved Artificial Potential Field Method with Distributed Representation and Scale-Invariant Path Planning</i> 🔍
+        </a>
+        has been accepted by <b>IEEE Transactions on Cognitive and Developmental Systems</b>.
+    </li>
+
+    <li>
+    <strong>[04/2025]&nbsp;</strong>
+    Our paper 
+    <a href="https://doi.org/10.1007/s11571-025-10254-w" target="_blank">
+        🧭 <i>A hippocampal navigation model through hierarchical memory organization</i> 🧠
+    </a> 
+    has been accepted in <b>Cognitive Neurodynamics</b>. 
+    </li>
+
+</ul>
+<p> </p>
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+
+
+
+
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+<!-- Publications Section -->
+<h2 id="publications">Publications</h2>
+    <div>
+    <b>* denotes equal contribution.</b> 
+    </div>
+
+<!--  --><!--  --><!--  --><!--  --><!--  -->
+<!-- ===================== Publication Item START ===================== -->
+<div class="pub-wrapper w-full inline-flex flex-wrap items-center
+    my-1.5 p-2.5 rounded bg-slate-100 dark:bg-slate-700 box-border
+    leading-tight justify-around"
+    id="improved-apf-distributed-representation-scale-invariant-2025"
+    itemscope itemtype="http://schema.org/ScholarlyArticle">
+
+    <!-- Thumbnail Image -->
+    <div class="pub-image basis-40 grow-0 shrink"
+        itemprop="image"
+        itemscope itemtype="http://schema.org/ImageObject">
+        <img alt="Illustration of NRF Distributed-Representation Planner"
+            itemprop="url"
+            src="img/improved_apf_planner.png"
+            class="w-full"/>
+    </div>
+
+    <!-- Text Content Block -->
+    <div class="publication grow shrink-2 basis-3/4 my-1.5 mx-2">
+
+        <!-- Title with DOI Link -->
+        <b>
+            <a href="https://doi.org/10.1109/TCDS.2025.3592082" target="_blank">
+                <span itemprop="name">
+                    An Improved Artificial Potential Field Method with Distributed Representation and Scale-Invariant Path Planning
+                </span>
+            </a>
+        </b>
+        <meta itemprop="headline"
+              content="An Improved Artificial Potential Field Method with Distributed Representation and Scale-Invariant Path Planning"/>
+        <br>
+
+        <!-- Authors -->
+        <b><span itemprop="author">Fei Song</span></b>,
+        <span itemprop="author" style="color: grey;">Yuxiu Shao</span>,
+        <span itemprop="author" style="color: grey;">Dengyao Jiang</span>,
+        <span itemprop="author" style="color: grey;">Ziyu Ren</span>,
+        <span itemprop="author" style="color: grey;">Fengzhen Tang</span>,
+        <span itemprop="author" style="color: grey;">Yandong Tang</span>,
+        <span itemprop="author" style="color: grey;">Bailu Si</span>
+        <br>
+
+        <!-- Venue -->
+        <div>
+            <b>IEEE Transactions on Cognitive and Developmental Systems, 2025</b>
+        </div>
+
+        <!-- Short Description -->
+        <div itemprop="description" class="pub-description text-sm my-1.5">
+            Inspired by distributed encoding mechanisms in neural receptive fields, this work proposes the
+            <b>Neuro-Receptive Field Planner (NRF)</b> — a novel reformulation of the Artificial Potential Field (APF) method
+            that replaces traditional scalar-force definitions with distributed attraction and repulsion representations,
+            combined with an automatic adaptive adjustment mechanism. 
+            NRF effectively decouples scale parameters, improves interpretability, and demonstrates robust, scale-invariant
+            path planning performance across static and dynamic environments, achieving the lowest average CV score among all baselines.
+        </div>
+
+        <!-- Buttons -->
+        <div class="pub-link-wrapper mt-1.5 text-sm">
+
+            <!-- Paper DOI -->
+            <span class="publication-link cursor-pointer bg-sky-600 dark:bg-sky-700
+                         hover:bg-sky-800 dark:hover:bg-sky-500 text-white rounded-sm p-1 mr-1">
+                <a itemprop="mainEntityOfPage"
+                   class="border-none text-white dark:text-zinc-200 hover:text-gray-900 hover:dark:text-gray-800"
+                   target="_blank"
+                   href="https://doi.org/10.1109/TCDS.2025.3592082">
+                    Paper
+                </a>
+            </span>
+
+            <!-- Cite Button -->
+            <span class="publication-link cursor-pointer bg-sky-600 dark:bg-sky-700
+                         hover:bg-sky-800 dark:hover:bg-sky-500 text-white rounded-sm p-1 mr-1">
+                <button class="open-modal text-inherit"
+                    data-target="#open-modal-improved-apf-distributed-representation-scale-invariant-2025">
+                    Cite
+                </button>
+            </span>
+        </div>
+    </div>
+</div>
+<!-- ================= Citation Popup Window ================= -->
+<div id="#open-modal-improved-apf-distributed-representation-scale-invariant-2025"
+    class="modal-window bg-tp-black invisible fixed top-0 left-0
+            right-0 bottom-0 transition-all pointer-events-none z-50">
+
+    <div class="absolute top-1/2 left-1/2 p-8 bg-white dark:bg-neutral-700
+                rounded-md max-w-full max-w-4/5 -translate-x-1/2 -translate-y-1/2">
+
+        <button id="#close-modal-improved-apf-distributed-representation-scale-invariant-2025"
+            title="Close" class="modal-close rounded-sm p-2">✕</button>
+
+        <h3>Cite:</h3>
+        <p><i>An Improved Artificial Potential Field Method with Distributed Representation and Scale-Invariant Path Planning</i></p>
+
+        <button class="modal-copy-citation pr-2 pl-1 my-2 ml-2
+                       bg-sky-600 dark:bg-sky-700 rounded-sm text-white
+                       dark:text-zinc-200 hover:bg-sky-800 hover:text-gray-900">
+            Copy to clipboard
+        </button>
+
+<pre class="bg-slate-100 dark:bg-slate-800"><code id="improved-apf-distributed-representation-scale-invariant-2025">
+@ARTICLE{11091598, 
+  author={Song, Fei and Shao, Yuxiu and Jiang, Dengyao and Ren, Ziyu and Tang, Fengzhen and Tang, Yandong and Si, Bailu},
+  journal={IEEE Transactions on Cognitive and Developmental Systems}, 
+  title={An Improved Artificial Potential Field Method with Distributed Representation and Scale-Invariant Path Planning}, 
+  year={2025},
+  volume={},
+  number={},
+  pages={1-15},
+  keywords={Force;Vectors;Encoding;Path planning;Neurons;Heuristic algorithms;Artificial intelligence;Silicon;Planning;Tuning;Path planning;Navigation;Artificial Potential Field Method;Distributed Representation;Brain-inspired Algorithm},
+  doi={10.1109/TCDS.2025.3592082}
+}
+</code></pre>
+    </div>
+</div>
+<!-- ===================== Publication Item END ===================== -->
+<!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  -->
+<!-- ===================== Publication Item START ===================== -->
+<div class="pub-wrapper w-full inline-flex flex-wrap items-center
+    my-1.5 p-2.5 rounded bg-slate-100 dark:bg-slate-700 box-border
+    leading-tight justify-around"
+    id="hippocampal-navigation-hierarchical-memory-2025"
+    itemscope itemtype="http://schema.org/ScholarlyArticle">
+
+    <!-- Thumbnail Image -->
+    <div class="pub-image basis-40 grow-0 shrink"
+        itemprop="image"
+        itemscope itemtype="http://schema.org/ImageObject">
+        <img alt="Illustration of Hippocampal Navigation Model"
+            itemprop="url"
+            src="img/hippocampal_navigation_model.png"
+            class="w-full"/>
+    </div>
+
+    <!-- Text Content Block -->
+    <div class="publication grow shrink-2 basis-3/4 my-1.5 mx-2">
+
+        <!-- Title with DOI link -->
+        <b>
+            <a href="https://doi.org/10.1007/s11571-025-10254-w" target="_blank">
+                <span itemprop="name">
+                    A Hippocampal Navigation Model Through Hierarchical Memory Organization
+                </span>
+            </a>
+        </b>
+        <meta itemprop="headline"
+                content="A Hippocampal Navigation Model Through Hierarchical Memory Organization"/>
+        <br>
+
+        <!-- Authors -->
+        <b><span itemprop="author">Fei Song</span></b>,
+        <span itemprop="author" style="color: grey;">Jinyu Li</span>,
+        <span itemprop="author" style="color: grey;">Fenzhen Tang</span>,
+        <span itemprop="author" style="color: grey;">Yandong Tang</span>,
+        <span itemprop="author" style="color: grey;">Bailu Si</span>
+        <br>
+
+        <!-- Venue -->
+        <div>
+            <b>Cognitive Neurodynamics, 2025</b>
+        </div>
+
+        <!-- Short description -->
+        <div itemprop="description" class="pub-description text-sm my-1.5">
+            Inspired by the hippocampal microcircuit and the ventral–dorsal architecture,
+            this work develops a unified <b>hierarchical memory-based navigation model</b>
+            that dynamically transitions between <b>vector navigation</b> and
+            episodic memory-guided path planning. Leveraging grid-cell decoding,
+            multi-scale episodic memory storage, and border-cell–based movement constraints,
+            the model reliably replicates complex navigation behaviors including
+            <b>goal-directed planning, efficient shortcut discovery,</b> and robust direction
+            selection—even under simulated hippocampal lesions. 
+        </div>
+
+        <!-- Buttons -->
+        <div class="pub-link-wrapper mt-1.5 text-sm">
+
+            <!-- Paper (DOI) -->
+            <span class="publication-link cursor-pointer bg-sky-600 dark:bg-sky-700
+                         hover:bg-sky-800 dark:hover:bg-sky-500 text-white rounded-sm p-1 mr-1">
+                <a itemprop="mainEntityOfPage"
+                   class="border-none text-white dark:text-zinc-200 hover:text-gray-900 hover:dark:text-gray-800"
+                   href="https://doi.org/10.1007/s11571-025-10254-w" target="_blank">
+                   Paper
+                </a>
+            </span>
+
+            <!-- Cite Button -->
+            <span class="publication-link cursor-pointer bg-sky-600 dark:bg-sky-700
+                         hover:bg-sky-800 dark:hover:bg-sky-500 text-white rounded-sm p-1 mr-1">
+                <button class="open-modal text-inherit"
+                    data-target="#open-modal-hippocampal-navigation-hierarchical-memory-2025">
+                    Cite
+                </button>
+            </span>
+        </div>
+
+    </div>
+</div>
+<!-- ============== Citation Popup Window ================= -->
+<div id="#open-modal-hippocampal-navigation-hierarchical-memory-2025"
+    class="modal-window bg-tp-black invisible fixed top-0 left-0
+            right-0 bottom-0 transition-all pointer-events-none z-50">
+
+    <div class="absolute top-1/2 left-1/2 p-8 bg-white dark:bg-neutral-700
+                rounded-md max-w-full max-w-4/5 -translate-x-1/2 -translate-y-1/2">
+
+        <button id="#close-modal-hippocampal-navigation-hierarchical-memory-2025"
+            title="Close" class="modal-close rounded-sm p-2">✕</button>
+
+        <h3>Cite:</h3>
+        <p><i>A Hippocampal Navigation Model Through Hierarchical Memory Organization</i></p>
+
+        <button class="modal-copy-citation pr-2 pl-1 my-2 ml-2
+                       bg-sky-600 dark:bg-sky-700 rounded-sm
+                       text-white dark:text-zinc-200
+                       hover:bg-sky-800 hover:text-gray-900">
+            Copy to clipboard
+        </button>
+
+        <pre class="bg-slate-100 dark:bg-slate-800"><code id="hippocampal-navigation-hierarchical-memory-2025">
+        @article{song2025hippocampal,
+        title={A hippocampal navigation model through hierarchical memory organization},
+        author={Song, Fei and Li, Jinyu and Tang, Fenzhen and Tang, Yandong and Si, Bailu},
+        journal={Cognitive Neurodynamics},
+        volume={19},
+        number={1},
+        pages={103},
+        year={2025},
+        publisher={Springer},
+        doi={10.1007/s11571-025-10254-w}
+        }
+        </code></pre>
+
+    </div>
+</div>
+<!-- ===================== Publication Item END ===================== -->
+<!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  -->
+<!-- ===================== Publication Item ===================== -->
+<div class="pub-wrapper w-full inline-flex flex-wrap items-center
+    my-1.5 p-2.5 rounded bg-slate-100 dark:bg-slate-700 box-border
+    leading-tight justify-around"
+    id="spatiotemporal-dual-stream-network-visual-odometry-2025"
+    itemscope itemtype="http://schema.org/ScholarlyArticle">
+
+    <!-- Thumbnail Image -->
+    <div class="pub-image basis-40 grow-0 shrink" itemprop="image"
+        itemscope itemtype="http://schema.org/ImageObject">
+        <img alt="Thumbnail of Spatiotemporal Dual-Stream Network for Visual Odometry"
+            itemprop="url"
+            src="img/spatiotemporal_visual_odometry.png"
+            class="w-full"/>
+    </div>
+
+    <!-- Text Block -->
+    <div class="publication grow shrink-2 basis-3/4 my-1.5 mx-2">
+        <!-- Title with hyperlink -->
+        <b>
+            <a href="https://doi.org/10.1109/LRA.2025.3544521" target="_blank">
+                <span itemprop="name">
+                    Spatiotemporal Dual-Stream Network for Visual Odometry
+                </span>
+            </a>
+        </b>
+        <meta itemprop="headline" content="Spatiotemporal Dual-Stream Network for Visual Odometry"/>
+        <br>
+
+        <!-- Authors -->
+        <span itemprop="author" style="color: grey;">Chang Xu</span>,
+        <span itemprop="author" style="color: grey;">Taiping Zeng</span>,
+        <span itemprop="author" style="color: grey;">Yifan Luo</span>,
+        <b><span itemprop="author">Fei Song</span></b>,
+        <span itemprop="author" style="color: grey;">Bailu Si</span>
+        <br>
+
+        <!-- Venue -->
+        <div>
+            <b>
+                IEEE Robotics and Automation Letters (RA-L), 2025
+            </b>
+        </div>
+
+        <!-- Short description -->
+        <div itemprop="description" class="pub-description text-sm my-1.5">
+            We propose a novel monocular visual odometry framework, the
+            <b>Spatiotemporal Dual-Stream Network (STDN-VO)</b>, consisting
+            of two parallel branches designed to extract spatial global context
+            and sequential temporal dependencies from image sequences.
+            Experiments on the KITTI dataset demonstrate superior performance
+            over existing deep learning-based VO methods, highlighting
+            robustness and improved pose estimation accuracy. 
+        </div>
+
+        <!-- Buttons -->
+        <div class="pub-link-wrapper mt-1.5 text-sm">
+            <!-- Paper (DOI) -->
+            <span class="publication-link cursor-pointer bg-sky-600 dark:bg-sky-700 hover:bg-sky-800 dark:hover:bg-sky-500 text-white rounded-sm p-1 mr-1">
+                <a itemprop="mainEntityOfPage"
+                    class="border-none text-white dark:text-zinc-200 hover:text-gray-900 hover:dark:text-gray-800"
+                    href="https://doi.org/10.1109/LRA.2025.3544521"
+                    target="_blank">
+                    Paper
+                </a>
+            </span>
+
+            <!-- Cite Modal Trigger -->
+            <span class="publication-link cursor-pointer bg-sky-600 dark:bg-sky-700 hover:bg-sky-800 dark:hover:bg-sky-500 text-white rounded-sm p-1 mr-1">
+                <button class="open-modal text-inherit"
+                    data-target="#open-modal-spatiotemporal-dual-stream-network-visual-odometry-2025">
+                    Cite
+                </button>
+            </span>
+        </div>
+    </div>
+</div>
+<!-- ===================== Citation Popup ===================== -->
+<div id="#open-modal-spatiotemporal-dual-stream-network-visual-odometry-2025"
+    class="modal-window bg-tp-black invisible fixed top-0 left-0 right-0 bottom-0
+    transition-all pointer-events-none z-50">
+
+    <div class="absolute top-1/2 left-1/2 p-8 bg-white dark:bg-neutral-700
+        max-w-full rounded-md max-w-4/5 -translate-x-1/2 -translate-y-1/2">
+
+        <button id="#close-modal-spatiotemporal-dual-stream-network-visual-odometry-2025"
+            title="Close"
+            class="modal-close rounded-sm p-2">✕</button>
+
+        <h3>Cite:</h3>
+        <p><i>Spatiotemporal Dual-Stream Network for Visual Odometry</i></p>
+
+        <button class="modal-copy-citation pr-2 pl-1 my-2 ml-2
+            bg-sky-600 dark:bg-sky-700 rounded-sm
+            text-white dark:text-zinc-200
+            dark:hover:text-gray-800 hover:text-gray-900 hover:bg-sky-800
+            disabled:bg-neutral-500 hover:disabled:text-white
+            dark:hover:disabled:text-zinc-200 dark:disabled:bg-neutral-500
+            dark:hover:bg-sky-500"
+            id="#copy-spatiotemporal-dual-stream-network-visual-odometry-2025">
+            Copy to clipboard
+        </button>
+
+        <pre class="bg-slate-100 dark:bg-slate-800"><code id="spatiotemporal-dual-stream-network-visual-odometry-2025">
+@ARTICLE{10897744,
+  author={Xu, Chang and Zeng, Taiping and Luo, Yifan and Song, Fei and Si, Bailu},
+  journal={IEEE Robotics and Automation Letters},
+  title={Spatiotemporal Dual-Stream Network for Visual Odometry},
+  year={2025},
+  volume={10},
+  number={4},
+  pages={3867-3874},
+  keywords={Feature extraction;Visualization;Correlation;Transformers;Spatiotemporal phenomena;Pose estimation;Data mining;Visual odometry;Deep learning;Odometry;Monocular visual odometry;dual-stream network;deep learning},
+  doi={10.1109/LRA.2025.3544521}}
+        </code></pre>
+    </div>
+</div>
+<!-- ===================== END Publication ===================== -->
+<!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+
+
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+
+
+
+
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+<!-- Academic Experience Section -->
+<section id="experience">
+    <h2>Academic Experience</h2>
+    <p>
+    My academic journey has been deeply shaped by interdisciplinary training across computation, cognition, and systems science, inspiring my long-term interest in understanding spatial representation and intelligent planning from both 🧠 biological and 💻 algorithmic perspectives .
+    </p>
+    <ul>
+    <li>
+        <strong>[2016.09 – 2017.06]&nbsp;</strong> 🎓  
+        Graduate coursework in Master's and Ph.D. programs at  
+        <b>University of Science and Technology of China (USTC)</b>,  
+        Hefei, Anhui, China.  
+        The training provided a solid foundation in mathematics, signal processing, and artificial intelligence theories 
+        as part of my early academic preparation.
+    </li>
+
+    <li>
+        <strong>[2017.07 – 2018.06]&nbsp;</strong> 🐭  
+        Research exchange at the  
+        <b>Institute of Brain Science, Shenzhen Institute of Advanced Technology (SIAT), CAS</b>,  
+        Shenzhen, China.  
+        I gained hands-on experience in neurophysiology experiments, neural data analysis, and hippocampal spatial representation studies.
+    </li>
+
+    <li>
+        <strong>[2021.03 – 2021.10]&nbsp;</strong> 💻  
+        Research collaboration at the  
+        <b>Peng Cheng Laboratory (PCL)</b>,  
+        Shenzhen, China.  
+        I worked on large-scale brain-area computational modeling and reinforcement-learning-based simulated navigation frameworks.
+    </li>
+
+    <li>
+        <strong>[2019 – 2025]&nbsp;</strong> 🤖  
+        Academic training and research at the  
+        <b>School of Systems Science, Beijing Normal University (BNU)</b>,  
+        Beijing, China.  
+        This period formed the core of my doctoral research, focusing on hippocampal computation, spatial representation, and biologically inspired navigation modeling.
+    </li>
+
+    </ul>
+</section>
+<p> </p>
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+
+
+
+
+
+
+
+
+
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+<!-- footer -->
+</main>
+
+<footer class="footer container h-10 text-center mt-1">
+<hr class="my-4">
+  <ul class="pl-0 mt-1">
+    
+    <li class="ml-2 first:before:content-none before:content-['•']
+               inline-block list-none">
+      <a class="ml-2 text-neutral-800
+                dark:text-neutral-400 border-none"
+          href="https://github.com/hugcis/hugo-astatine-theme">Code</a>
+    </li>
+    <li class="ml-2 first:before:content-none before:content-['•']
+                text-neutral-800 dark:text-neutral-400 inline-block list-none">
+      <span class="ml-2">© 2025 😊 Fei Song</span>
+    </li>
+  </ul>
+</footer>
+<script>
+ 
+ function toggleModal(win) {
+     return ((event) => {
+         if (event.target.id.startsWith("#open-modal") || 
+             event.target.id.startsWith("#close-modal") || 
+             event.target.classList.contains("open-modal")) {
+             event.stopPropagation();
+             win.classList.toggle("invisible");
+             win.classList.toggle("pointer-events-auto");
+             document.body.classList.toggle("pointer-events-none");
+         }
+     });
+ }
+ var list = document.getElementsByClassName("open-modal");
+ for (let item of list) {
+     var id = item.attributes["data-target"].textContent;
+	 var modWin = document.getElementById(id);
+     var closeButton = document.getElementById(id.replace("open", "close"));
+
+	 item.addEventListener('click', toggleModal(modWin));
+     closeButton.addEventListener('click', toggleModal(modWin));
+     modWin.addEventListener('click', toggleModal(modWin));
+ }
+ var clipboardCopyButtons = document.getElementsByClassName("modal-copy-citation");
+ for (let button of clipboardCopyButtons) {
+     let citation_id = button.id.replace("#copy-", "");
+     let citation_text = document.getElementById(citation_id);
+     button.addEventListener('click', function (clicked) {
+        return function () {
+            if (!clicked) {
+                var last = this.innerHTML;
+                navigator.clipboard
+                         .writeText(citation_text.innerHTML)
+                         .then(() => {
+                             this.innerHTML = "Copied!";
+                             this.disabled = true;
+                         },
+                               () => {this.innerHTML = "Error copying!";});
+                clicked = true;
+                setTimeout(function () {
+                    this.innerHTML = last;
+                    this.disabled = false;
+                    clicked = false;
+                }.bind(this), 1000);
+            }
+        };
+     }(false), this);
+ }
+</script>
+
+
+<!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  --><!--  -->
+<script async data-id="101469813" src="//static.getclicky.com/js"></script>
+
+
+  </body>
+</html>
