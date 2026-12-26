@@ -1,13 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Minglu Zhao</title>
-    <link>https://mingluzhao.github.io/about/</link>
-    <description>Recent content on Minglu Zhao</description>
-    
+    <title>Fei Song</title>
+    <link>https://songfei-psy.github.io/</link>
+    <description>Research and publications by Fei Song at Shanghai Jiao Tong University.</description>
     <language>en-us</language>
-    
-    <atom:link href="https://mingluzhao.github.io/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="https://songfei-psy.github.io/index.xml" rel="self" type="application/rss+xml"/>
   </channel>
 </rss>
